@@ -4,20 +4,23 @@ import 'package:my_app/src/core/design_system/tokens/app_spacing.dart';
 import 'package:my_app/src/core/design_system/widgets/app_primary_button.dart';
 import 'package:my_app/src/core/design_system/widgets/app_shell_background.dart';
 import 'package:my_app/src/core/design_system/widgets/app_surface_card.dart';
+import 'package:my_app/src/core/services/local_storage_service.dart';
+import 'package:my_app/src/core/utils/app_logger.dart';
+import 'package:my_app/src/core/utils/app_navigator.dart';
+import 'package:my_app/src/core/utils/app_toast.dart';
+import 'package:my_app/src/shared/extensions/build_context_x.dart';
 
 class OnboardingPage extends StatelessWidget {
   const OnboardingPage({super.key});
 
   @override
   Widget build(BuildContext context) {
-    final textTheme = Theme.of(context).textTheme;
-    const points = [
-      ('Daily flow', 'Plan work blocks, personal rituals, and focus windows.'),
-      ('Shared cadence', 'Keep teams aligned with simple status snapshots.'),
-      (
-        'Better follow-through',
-        'Move from goals to action with less friction.',
-      ),
+    final l10n = context.l10n;
+    final textTheme = context.textTheme;
+    final points = [
+      (l10n.onboardingItem1Title, l10n.onboardingItem1Description),
+      (l10n.onboardingItem2Title, l10n.onboardingItem2Description),
+      (l10n.onboardingItem3Title, l10n.onboardingItem3Description),
     ];
 
     return Scaffold(
@@ -29,15 +32,9 @@ class OnboardingPage extends StatelessWidget {
               crossAxisAlignment: CrossAxisAlignment.start,
               children: [
                 const SizedBox(height: AppSpacing.md),
-                Text(
-                  'Design your day with intent.',
-                  style: textTheme.displaySmall,
-                ),
+                Text(l10n.onboardingTitle, style: textTheme.displaySmall),
                 const SizedBox(height: AppSpacing.md),
-                Text(
-                  'Aster combines a calm interface with strong information hierarchy so the first-run experience already feels like a product, not a placeholder.',
-                  style: textTheme.bodyLarge,
-                ),
+                Text(l10n.onboardingDescription, style: textTheme.bodyLarge),
                 const SizedBox(height: AppSpacing.xl),
                 Expanded(
                   child: ListView.separated(
@@ -86,15 +83,28 @@ class OnboardingPage extends StatelessWidget {
                 ),
                 const SizedBox(height: AppSpacing.md),
                 AppPrimaryButton(
-                  label: 'Continue to login',
+                  label: l10n.continueToLogin,
                   icon: Icons.arrow_forward_rounded,
-                  onPressed: () =>
-                      Navigator.of(context).pushReplacementNamed('/login'),
+                  onPressed: () async {
+                    await LocalStorageService.setBool(
+                      StorageKeys.onboardingSeen,
+                      true,
+                    );
+                    if (!context.mounted) {
+                      return;
+                    }
+                    AppLogger.info('Onboarding finished');
+                    context.showToast(
+                      l10n.onboardingCompleted,
+                      type: AppToastType.success,
+                    );
+                    AppNavigator.pushReplacementNamed(context, '/login');
+                  },
                 ),
                 const SizedBox(height: AppSpacing.sm),
                 Center(
                   child: Text(
-                    'Curated for clean onboarding, scalable architecture, and quick iteration.',
+                    l10n.onboardingFooter,
                     style: textTheme.bodySmall?.copyWith(
                       color: AppColors.slate,
                     ),

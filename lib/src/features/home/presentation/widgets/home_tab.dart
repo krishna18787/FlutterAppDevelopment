@@ -1,26 +1,29 @@
 import 'package:flutter/material.dart';
+import 'package:my_app/src/core/formatters/app_date_formatter.dart';
 import 'package:my_app/src/core/design_system/tokens/app_colors.dart';
 import 'package:my_app/src/core/design_system/tokens/app_spacing.dart';
-import 'package:my_app/src/core/design_system/widgets/app_shell_background.dart';
 import 'package:my_app/src/core/design_system/widgets/app_surface_card.dart';
+import 'package:my_app/src/l10n/generated/app_localizations.dart';
 
 class HomeTab extends StatelessWidget {
   const HomeTab({super.key});
 
   @override
   Widget build(BuildContext context) {
+    final l10n = AppLocalizations.of(context);
     final textTheme = Theme.of(context).textTheme;
+    final locale = Localizations.localeOf(context).languageCode;
+    final today = AppDateFormatter.fullDate(DateTime.now(), locale: locale);
 
     return SafeArea(
       child: ListView(
         padding: const EdgeInsets.all(AppSpacing.lg),
         children: [
-          Text('Good jkkjk', style: textTheme.displaySmall),
+          Text(l10n.homeGreeting, style: textTheme.displaySmall),
           const SizedBox(height: AppSpacing.xs),
-          Text(
-            'Your day is balanced across focus work, meetings, and recovery.',
-            style: textTheme.bodyLarge,
-          ),
+          Text(today, style: textTheme.titleMedium),
+          const SizedBox(height: AppSpacing.xs),
+          Text(l10n.homeDescription, style: textTheme.bodyLarge),
           const SizedBox(height: AppSpacing.lg),
           Container(
             padding: const EdgeInsets.all(AppSpacing.lg),
@@ -32,7 +35,7 @@ class HomeTab extends StatelessWidget {
               crossAxisAlignment: CrossAxisAlignment.start,
               children: [
                 Text(
-                  'Today score',
+                  l10n.todayScore,
                   style: textTheme.titleMedium?.copyWith(color: Colors.white70),
                 ),
                 const SizedBox(height: AppSpacing.sm),
@@ -42,7 +45,7 @@ class HomeTab extends StatelessWidget {
                 ),
                 const SizedBox(height: AppSpacing.sm),
                 Text(
-                  'You are trending ahead of your weekly planning target.',
+                  l10n.todayScoreDescription,
                   style: textTheme.bodyLarge?.copyWith(color: Colors.white70),
                 ),
               ],
@@ -54,7 +57,7 @@ class HomeTab extends StatelessWidget {
               Expanded(
                 child: AppSurfaceCard(
                   child: _Metric(
-                    title: 'Focus blocks',
+                    title: l10n.focusBlocks,
                     value: '06',
                     color: AppColors.info,
                   ),
@@ -64,7 +67,7 @@ class HomeTab extends StatelessWidget {
               Expanded(
                 child: AppSurfaceCard(
                   child: _Metric(
-                    title: 'Meetings',
+                    title: l10n.meetings,
                     value: '03',
                     color: AppColors.coral,
                   ),
@@ -77,18 +80,21 @@ class HomeTab extends StatelessWidget {
             child: Column(
               crossAxisAlignment: CrossAxisAlignment.start,
               children: [
-                Text('Next up', style: textTheme.titleLarge),
+                Text(l10n.nextUp, style: textTheme.titleLarge),
                 const SizedBox(height: AppSpacing.md),
-                const _TimelineTile(
-                  time: '09:30',
-                  title: 'Design critique',
-                  subtitle: 'Review mobile onboarding and component polish.',
+                _TimelineTile(
+                  time: AppDateFormatter.shortTime(
+                    DateTime.now(),
+                    locale: locale,
+                  ),
+                  title: l10n.designCritique,
+                  subtitle: l10n.designCritiqueSubtitle,
                 ),
                 const Divider(),
-                const _TimelineTile(
+                _TimelineTile(
                   time: '11:00',
-                  title: 'Deep work sprint',
-                  subtitle: 'Finalize UI scaffolding and document tokens.',
+                  title: l10n.deepWorkSprint,
+                  subtitle: l10n.deepWorkSprintSubtitle,
                 ),
               ],
             ),

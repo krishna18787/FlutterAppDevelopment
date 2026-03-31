@@ -1,0 +1,100 @@
+{
+  "@@locale": "en",
+  "appTitle": "Aster",
+  "splashTagline": "Plan smart. Move faster.",
+  "splashDescription": "A refined starter experience for onboarding, authentication, and a polished home shell.",
+  "onboardingTitle": "Design your day with intent.",
+  "onboardingDescription": "Aster combines a calm interface with strong information hierarchy so the first-run experience already feels like a product, not a placeholder.",
+  "onboardingItem1Title": "Daily flow",
+  "onboardingItem1Description": "Plan work blocks, personal rituals, and focus windows.",
+  "onboardingItem2Title": "Shared cadence",
+  "onboardingItem2Description": "Keep teams aligned with simple status snapshots.",
+  "onboardingItem3Title": "Better follow-through",
+  "onboardingItem3Description": "Move from goals to action with less friction.",
+  "continueToLogin": "Continue to login",
+  "onboardingFooter": "Curated for clean onboarding, scalable architecture, and quick iteration.",
+  "onboardingCompleted": "Onboarding completed",
+  "loginWelcomeBack": "Welcome back",
+  "loginDescription": "Log in to continue your flow, review priorities, and pick up where you left off.",
+  "workEmail": "Work email",
+  "workEmailHint": "name@company.com",
+  "password": "Password",
+  "passwordHint": "Enter password",
+  "forgotPassword": "Forgot password?",
+  "forgotPasswordNotReady": "Forgot password flow is not connected yet",
+  "login": "Log in",
+  "welcomeBackToast": "Welcome back",
+  "invalidCredentials": "Invalid credentials provided",
+  "quickAccess": "Quick access",
+  "biometricReady": "Biometric ready",
+  "ssoCompatible": "SSO compatible",
+  "secureSession": "Secure session",
+  "homeTab": "Home",
+  "profileTab": "Profile",
+  "settingsTab": "Settings",
+  "switchedTo": "Switched to {tab}",
+  "@switchedTo": {
+    "placeholders": {
+      "tab": {
+        "type": "String"
+      }
+    }
+  },
+  "homeGreeting": "Good morning, Krishna",
+  "homeDescription": "Your day is balanced across focus work, meetings, and recovery.",
+  "todayScore": "Today score",
+  "todayScoreDescription": "You are trending ahead of your weekly planning target.",
+  "focusBlocks": "Focus blocks",
+  "meetings": "Meetings",
+  "nextUp": "Next up",
+  "designCritique": "Design critique",
+  "designCritiqueSubtitle": "Review mobile onboarding and component polish.",
+  "deepWorkSprint": "Deep work sprint",
+  "deepWorkSprintSubtitle": "Finalize UI scaffolding and document tokens.",
+  "profileName": "Krishna Kumar Verma",
+  "profileRole": "Senior Product Builder",
+  "skillUiSystems": "UI Systems",
+  "skillFlutter": "Flutter",
+  "skillStrategy": "Strategy",
+  "email": "Email",
+  "team": "Team",
+  "location": "Location",
+  "teamValue": "Product Experience",
+  "locationValue": "Bengaluru, India",
+  "settingsTitle": "Settings",
+  "settingsDescription": "The environment strategy is already wired so QA, DEV, and PROD can diverge safely when services are added.",
+  "currentEnvironment": "Current environment",
+  "networkStatus": "Network status",
+  "online": "Online",
+  "offline": "Offline",
+  "localStorage": "Local storage",
+  "onboardingStatus": "Onboarding: {value}",
+  "@onboardingStatus": {
+    "placeholders": {
+      "value": {
+        "type": "String"
+      }
+    }
+  },
+  "loggedInStatus": "Logged in: {value}",
+  "@loggedInStatus": {
+    "placeholders": {
+      "value": {
+        "type": "String"
+      }
+    }
+  },
+  "notifications": "Notifications",
+  "notificationsSubtitle": "Plan alerts, reminders, and delivery preferences.",
+  "appearance": "Appearance",
+  "appearanceSubtitle": "Color tokens and typography now come from one theme layer.",
+  "privacy": "Privacy",
+  "privacySubtitle": "Authentication and session rules can attach here later.",
+  "language": "Language",
+  "languageSubtitle": "Choose how the app text should appear.",
+  "systemDefault": "System default",
+  "english": "English",
+  "hindi": "Hindi",
+  "yes": "Yes",
+  "no": "No"
+}

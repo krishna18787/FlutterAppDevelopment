@@ -1,0 +1,100 @@
+{
+  "@@locale": "hi",
+  "appTitle": "एस्टर",
+  "splashTagline": "समझदारी से योजना बनाएं। तेज़ी से आगे बढ़ें।",
+  "splashDescription": "ऑनबोर्डिंग, ऑथेंटिकेशन और एक बेहतर होम शेल के लिए एक परिष्कृत शुरुआती अनुभव।",
+  "onboardingTitle": "अपने दिन को उद्देश्य के साथ डिज़ाइन करें।",
+  "onboardingDescription": "एस्टर शांत इंटरफ़ेस और मज़बूत सूचना संरचना को मिलाता है ताकि पहली बार का अनुभव भी तैयार उत्पाद जैसा लगे, न कि प्लेसहोल्डर जैसा।",
+  "onboardingItem1Title": "दैनिक प्रवाह",
+  "onboardingItem1Description": "वर्क ब्लॉक्स, व्यक्तिगत रूटीन और फोकस विंडो की योजना बनाएं।",
+  "onboardingItem2Title": "साझा तालमेल",
+  "onboardingItem2Description": "सरल स्टेटस स्नैपशॉट्स के साथ टीम को एक दिशा में रखें।",
+  "onboardingItem3Title": "बेहतर निष्पादन",
+  "onboardingItem3Description": "कम रुकावट के साथ लक्ष्यों को कार्रवाई में बदलें।",
+  "continueToLogin": "लॉगिन पर जाएँ",
+  "onboardingFooter": "स्वच्छ ऑनबोर्डिंग, स्केलेबल आर्किटेक्चर और तेज़ी से इटरेशन के लिए तैयार।",
+  "onboardingCompleted": "ऑनबोर्डिंग पूरी हो गई",
+  "loginWelcomeBack": "वापसी पर स्वागत है",
+  "loginDescription": "अपना फ्लो जारी रखने, प्राथमिकताएँ देखने और वहीं से शुरू करने के लिए लॉगिन करें जहाँ आपने छोड़ा था।",
+  "workEmail": "कार्य ईमेल",
+  "workEmailHint": "name@company.com",
+  "password": "पासवर्ड",
+  "passwordHint": "पासवर्ड दर्ज करें",
+  "forgotPassword": "पासवर्ड भूल गए?",
+  "forgotPasswordNotReady": "फॉरगॉट पासवर्ड फ़्लो अभी जुड़ा नहीं है",
+  "login": "लॉग इन",
+  "welcomeBackToast": "वापसी पर स्वागत है",
+  "invalidCredentials": "अमान्य क्रेडेंशियल्स दिए गए हैं",
+  "quickAccess": "त्वरित पहुँच",
+  "biometricReady": "बायोमेट्रिक तैयार",
+  "ssoCompatible": "SSO संगत",
+  "secureSession": "सुरक्षित सत्र",
+  "homeTab": "होम",
+  "profileTab": "प्रोफ़ाइल",
+  "settingsTab": "सेटिंग्स",
+  "switchedTo": "{tab} पर स्विच किया गया",
+  "@switchedTo": {
+    "placeholders": {
+      "tab": {
+        "type": "String"
+      }
+    }
+  },
+  "homeGreeting": "सुप्रभात, कृष्णा",
+  "homeDescription": "आपका दिन फोकस वर्क, मीटिंग्स और रिकवरी के बीच संतुलित है।",
+  "todayScore": "आज का स्कोर",
+  "todayScoreDescription": "आप अपनी साप्ताहिक योजना लक्ष्य से आगे चल रहे हैं।",
+  "focusBlocks": "फोकस ब्लॉक्स",
+  "meetings": "मीटिंग्स",
+  "nextUp": "अगला काम",
+  "designCritique": "डिज़ाइन समीक्षा",
+  "designCritiqueSubtitle": "मोबाइल ऑनबोर्डिंग और कंपोनेंट पॉलिश की समीक्षा करें।",
+  "deepWorkSprint": "डीप वर्क स्प्रिंट",
+  "deepWorkSprintSubtitle": "यूआई स्कैफ़ोल्डिंग को अंतिम रूप दें और टोकन डॉक्यूमेंट करें।",
+  "profileName": "कृष्णा कुमार वर्मा",
+  "profileRole": "सीनियर प्रोडक्ट बिल्डर",
+  "skillUiSystems": "यूआई सिस्टम्स",
+  "skillFlutter": "फ़्लटर",
+  "skillStrategy": "रणनीति",
+  "email": "ईमेल",
+  "team": "टीम",
+  "location": "स्थान",
+  "teamValue": "प्रोडक्ट एक्सपीरियंस",
+  "locationValue": "बेंगलुरु, भारत",
+  "settingsTitle": "सेटिंग्स",
+  "settingsDescription": "एनवायरनमेंट स्ट्रैटेजी पहले से जुड़ी हुई है ताकि QA, DEV और PROD सुरक्षित रूप से अलग-अलग काम कर सकें जब सेवाएँ जोड़ी जाएँ।",
+  "currentEnvironment": "वर्तमान एनवायरनमेंट",
+  "networkStatus": "नेटवर्क स्थिति",
+  "online": "ऑनलाइन",
+  "offline": "ऑफ़लाइन",
+  "localStorage": "लोकल स्टोरेज",
+  "onboardingStatus": "ऑनबोर्डिंग: {value}",
+  "@onboardingStatus": {
+    "placeholders": {
+      "value": {
+        "type": "String"
+      }
+    }
+  },
+  "loggedInStatus": "लॉग इन: {value}",
+  "@loggedInStatus": {
+    "placeholders": {
+      "value": {
+        "type": "String"
+      }
+    }
+  },
+  "notifications": "नोटिफिकेशन्स",
+  "notificationsSubtitle": "अलर्ट्स, रिमाइंडर्स और डिलीवरी प्राथमिकताएँ प्लान करें।",
+  "appearance": "दिखावट",
+  "appearanceSubtitle": "रंग टोकन और टाइपोग्राफी अब एक ही थीम लेयर से आती हैं।",
+  "privacy": "गोपनीयता",
+  "privacySubtitle": "ऑथेंटिकेशन और सेशन नियम बाद में यहाँ जोड़े जा सकते हैं।",
+  "language": "भाषा",
+  "languageSubtitle": "ऐप का पाठ किस भाषा में दिखे, यह चुनें।",
+  "systemDefault": "सिस्टम डिफ़ॉल्ट",
+  "english": "अंग्रेज़ी",
+  "hindi": "हिंदी",
+  "yes": "हाँ",
+  "no": "नहीं"
+}
